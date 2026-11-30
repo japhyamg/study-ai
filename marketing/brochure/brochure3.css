@@ -31,7 +31,7 @@ body{background:#fff;color:var(--ink);font-family:var(--ff-text);}
 .logo img{height:7.6mm;display:block;}
 .wordmark{font-family:var(--ff-display);font-weight:800;font-size:13pt;letter-spacing:-.03em;line-height:1;color:var(--black);white-space:nowrap;}
 .wordmark i{font-style:normal;color:var(--orange);}
-.rule{position:absolute;left:14mm;right:14mm;top:20mm;height:.3mm;background:var(--line-strong);}
+/* header hairline removed: it printed as a stray rule across the page */
 .pageno{font-family:var(--ff-display);font-weight:600;font-size:7.6pt;color:var(--faint);letter-spacing:.08em;}
 .footline{font-size:7.4pt;color:var(--faint);letter-spacing:.02em;}
 
