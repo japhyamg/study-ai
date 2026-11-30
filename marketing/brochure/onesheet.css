@@ -35,7 +35,9 @@ body{background:#fff;color:var(--ink);font-family:var(--ff-text);}
 .tblock{margin-top:6mm;}
 .kicker{font-family:var(--ff-display);font-weight:700;font-size:7pt;letter-spacing:.22em;text-transform:uppercase;color:var(--indigo);}
 h1{font-family:var(--ff-display);font-weight:800;font-size:19pt;line-height:1.16;letter-spacing:-.024em;color:var(--black);margin-top:2.6mm;}
-h1 em{font-style:normal;color:var(--orange);}
+.c1{color:var(--indigo);}
+.c2{color:var(--orange);}
+.c3{color:var(--green);}
 .lede{font-size:8.6pt;line-height:1.5;color:var(--soft);margin-top:2.6mm;max-width:172mm;}
 .meta{display:flex;gap:5mm;margin-top:3mm;font-size:6.8pt;color:var(--faint);letter-spacing:.03em;}
 .meta b{font-family:var(--ff-display);font-weight:600;color:var(--ink);}
