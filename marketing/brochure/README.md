@@ -3,7 +3,7 @@
 Two built deliverables live at the repo root:
 
 - `StudyAI-Brochure.pdf` — full 8-page **landscape** A4 brochure.
-- `StudyAI-Brochure-3page.pdf` — 3-page **portrait** A4 print summary.
+- `StudyAI-Brochure-3page.pdf` — 3-page **portrait** A4 executive summary for print and hand-over.
 
 This folder holds the editable source for both.
 
@@ -14,6 +14,7 @@ every number and screen matches the ShowcaseSeeder demo data.
 
 ## Layout
 - `brochure.html` / `brochure.css`  the 8 brochure pages (Eazy-Learn brand)
+- `brochure3.html` / `brochure3.css`  the 3 portrait executive summary pages (flow layout, measured for print)
 - `screens/*.html` + `screens.css`  faithful product-UI replicas (teacher dashboard,
   study guide, flashcards, quiz, study session, topics)
 - `shots/`      high-res captures of each screen (2x)
@@ -31,6 +32,6 @@ Requires the Chromium toolchain used elsewhere in `marketing/` (playwright-core 
     # 3. re-build the 3-page portrait print summary
     LD_LIBRARY_PATH=$PWD/libs:$PWD/libs/lib node render3.js
 
-Output: `StudyAI-Brochure.pdf` and `pages/p1..p8.png`.
+Output: `StudyAI-Brochure.pdf`, `pages/p1..p8.png` and `pages3/p1..p3.png`.
 
 Copy the PDF to the repo root and `public/downloads/` after rebuilding.
