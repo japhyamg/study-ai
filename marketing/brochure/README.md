@@ -4,6 +4,7 @@ Two built deliverables live at the repo root:
 
 - `StudyAI-Brochure.pdf` — full 8-page **landscape** A4 brochure.
 - `StudyAI-Brochure-3page.pdf` — 3-page **portrait** A4 executive summary for print and hand-over.
+- `StudyAI-Executive-Summary-1page.pdf` — one-page, text-only A4 capability summary.
 
 This folder holds the editable source for both.
 
@@ -15,6 +16,7 @@ every number and screen matches the ShowcaseSeeder demo data.
 ## Layout
 - `brochure.html` / `brochure.css`  the 8 brochure pages (Eazy-Learn brand)
 - `brochure3.html` / `brochure3.css`  the 3 portrait executive summary pages (flow layout, measured for print)
+- `onesheet.html` / `onesheet.css`  the single text-only page, columns measured to sit above the footer
 - `screens/*.html` + `screens.css`  faithful product-UI replicas (teacher dashboard,
   study guide, flashcards, quiz, study session, topics)
 - `shots/`      high-res captures of each screen (2x)

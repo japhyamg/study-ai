@@ -1,0 +1,137 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="onesheet.css"></head>
+<body>
+<section class="page">
+
+  <div class="hdr">
+    <div class="logo"><img src="art/Eazy-learn.png" alt="Eazy-Learn"></div>
+    <div class="marks">
+      <div class="wordmark">Study<i>AI</i></div>
+      <div class="byline">A product of Eazy-Learn</div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="kicker">Executive summary &nbsp;·&nbsp; for school owners and proprietors</div>
+    <h1>The notes your teachers already write, turned into revision pupils <em>actually use.</em></h1>
+    <p class="lede">StudyAI is a web platform for secondary schools: a teacher uploads a lesson note, the AI drafts a study guide, flashcards and exam questions, the teacher approves or edits every item, and pupils revise through spaced repetition. Fees, marking and admin stay where they are. StudyAI handles the revision that happens between lessons.</p>
+    <div class="meta">
+      <span><b>Prepared for:</b> school leadership</span>
+      <span><b>Product:</b> StudyAI by Eazy-Learn</span>
+      <span><b>Status:</b> live, running on real school data</span>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div class="col">
+
+      <div class="sec">
+        <h2><span class="n">01</span> The problem it solves</h2>
+        <p>Revision material is built by hand, after hours, usually once. Pupils still revise by re-reading a notebook the night before a test, so the same weak topics come back every term. StudyAI makes the material once from the work teachers have already done, and keeps re-serving it until it is known.</p>
+      </div>
+
+      <div class="sec">
+        <h2><span class="n">02</span> How it works, end to end</h2>
+        <ul>
+          <li><b>Upload.</b> A teacher uploads a lesson note as a PDF, Word document, slide deck, video or YouTube link, web address or typed text.</li>
+          <li><b>AI drafts.</b> The platform returns a study guide, a flashcard set and a batch of exam questions in minutes.</li>
+          <li><b>Teacher approves.</b> Every card, question and guide is reviewed and editable. Nothing reaches a pupil until a teacher publishes it.</li>
+          <li><b>Pupils study.</b> Each pupil gets a personal queue of cards due today, sits exams online, and results flow back to the teacher automatically.</li>
+        </ul>
+      </div>
+
+      <div class="sec">
+        <h2><span class="n">03</span> What teachers get</h2>
+        <ul>
+          <li><b>Study guides</b> with sections, key formulas and worked examples, editable line by line.</li>
+          <li><b>Flashcards</b> approved one card at a time, or all at once, with edit and delete before publishing.</li>
+          <li><b>Question generation</b> in four formats: multiple choice, true or false, fill in the blank and short answer, from 3 to 30 per upload.</li>
+          <li><b>Explanations</b> written for every question, so pupils learn from the marking.</li>
+          <li><b>Question bank</b> filed by subject, difficulty and tag for reuse in any term.</li>
+          <li><b>Exam builder</b> with duration, pass mark, attempt limits, question and option shuffling, negative marking and a start and end window.</li>
+          <li><b>Exam analytics</b> showing attempts, average score and a per-question breakdown after every sitting.</li>
+        </ul>
+      </div>
+
+      <div class="sec g">
+        <h2><span class="n">04</span> What pupils get</h2>
+        <ul>
+          <li><b>A daily study queue</b> that knows which cards are due, instead of a pile of notes.</li>
+          <li><b>Four-way self-rating</b> after each card (Again, Hard, Good, Easy) which sets the next review date.</li>
+          <li><b>Spaced repetition</b> scheduled with FSRS, with an SM-2 fallback. Cards rated Again or Hard return within hours, not next term.</li>
+          <li><b>Topic generation</b> on demand for any subject, so a pupil can get a fresh explanation of something they missed.</li>
+          <li><b>Online exams</b> with instant results where the school chooses to show them.</li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="col">
+
+      <div class="sec o">
+        <h2><span class="n">05</span> What owners and admins get</h2>
+        <ul>
+          <li><b>One school workspace</b> covering staff, pupils, classes, subjects, terms and materials.</li>
+          <li><b>Classes with join codes</b> and enrolment, so pupils join themselves and the register maintains itself.</li>
+          <li><b>Terms with dates</b> and an active term, so classes and results are filed correctly.</li>
+          <li><b>Role-based access</b> on every screen: super admin, admin, teacher and pupil see only what they should.</li>
+          <li><b>A monthly AI token cap per teacher</b>, set by you and enforced at the limit. Default 1,000,000 tokens per teacher per month.</li>
+          <li><b>A usage log</b> recording tokens and cost for every AI request, per teacher and per month.</li>
+          <li><b>Super admin tools</b> for schools, AI providers, token limits and platform-wide usage reporting.</li>
+        </ul>
+      </div>
+
+      <div class="sec">
+        <h2><span class="n">06</span> The AI layer</h2>
+        <ul>
+          <li><b>Provider neutral.</b> Any OpenAI-compatible provider can be configured, with more than one stored and one active.</li>
+          <li><b>Under your control.</b> Endpoint, model and key are set by the administrator and never exposed to staff or pupils.</li>
+          <li><b>Three outputs per upload:</b> study guide, flashcards and questions, generated together.</li>
+          <li><b>Cost discipline.</b> Responses are cached so nobody pays twice, and every call is metered.</li>
+          <li><b>Teacher gate.</b> There is no path from AI output to a pupil that does not pass through a teacher.</li>
+        </ul>
+      </div>
+
+      <div class="sec">
+        <h2><span class="n">07</span> Deployment and fit</h2>
+        <div class="facts">
+          <div><span class="k">Built on</span><span class="v">Laravel 12, PHP 8.2, PostgreSQL</span></div>
+          <div><span class="k">Access</span><span class="v">Any modern browser, phone, tablet or laptop. Nothing to install.</span></div>
+          <div><span class="k">Schools</span><span class="v">Multi-school from one installation, each with its own staff, classes and data.</span></div>
+          <div><span class="k">Data</span><span class="v">Held in the school's own deployment, with role-scoped access throughout.</span></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <h2><span class="n">08</span> Getting started</h2>
+        <ul>
+          <li><b>Demo.</b> We load your subjects, classes and term dates on the call.</li>
+          <li><b>Train teachers.</b> One sitting, using a real lesson they already teach.</li>
+          <li><b>Go live.</b> Pupils join with invite codes and start revising the same week.</li>
+          <li><b>Review.</b> Usage, spend and results are visible from the first week.</li>
+        </ul>
+      </div>
+
+      <div class="pull">
+        <b>No new hardware. No new staff. You set the spend.</b>
+        <span>StudyAI sits alongside your timetable. It does not replace your teachers, your scheme of work or your examinations policy.</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="addr">
+      <b>Eazy-Learn</b><br>
+      Moshood Abiola Rd, Garki Area 1, Abuja
+    </div>
+    <div class="addr">
+      www.eazy-learn.com<br>
+      hello@eazy-learn.com &nbsp;·&nbsp; +234 (0) 814 175 2518
+    </div>
+    <div class="cta">
+      <b>Book a free demo</b>
+      <span>www.eazy-learn.com</span>
+    </div>
+  </div>
+
+</section>
+</body></html>
